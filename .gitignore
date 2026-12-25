@@ -1,0 +1,24 @@
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.vscode/
+*.sln
+*.VC.db
+*.opendb
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+.mcp.json
+Content/Backups/
+.codex/config.toml
+Content/Fab/
+Materials_Frabric/
+Content/Materials_Frabric/
